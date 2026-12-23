@@ -250,9 +250,9 @@ export function LessonPage({ lesson, path, topic, topicTitles }: Props) {
           <SubHeading>Line by line</SubHeading>
           <dl className="space-y-3">
             {lesson.code.walkthrough.map((w) => (
-              <div key={w.lines} className="grid gap-1 sm:grid-cols-[6rem_1fr] sm:gap-4">
+              <div key={w.lines} className="grid gap-1 sm:grid-cols-[6rem_minmax(0,1fr)] sm:gap-4">
                 <dt className="font-mono text-sm text-fg-faint">lines {w.lines}</dt>
-                <dd className="text-fg-muted">
+                <dd className="min-w-0 text-fg-muted [overflow-wrap:anywhere]">
                   <RichText text={w.text} />
                 </dd>
               </div>

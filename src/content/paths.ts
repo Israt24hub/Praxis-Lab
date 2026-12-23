@@ -383,7 +383,7 @@ export const paths: LearningPath[] = [
     title: "Natural Language Processing",
     destination:
       "Turn text into model inputs, train text classifiers, and explain how sequence models led to the transformer.",
-    summary: "Tokenization, embeddings and attention, built up from strong simple baselines — including for low-resource languages.",
+    summary: "Tokenization, embeddings and attention, built up from strong simple baselines on real English review data.",
     level: "intermediate",
     prerequisitePaths: ["deep-learning"],
     prerequisiteSkills: ["PyTorch tensors and training loops"],
@@ -394,9 +394,10 @@ export const paths: LearningPath[] = [
         summary: "Normalisation, cleaning and the decisions that quietly change meaning, such as removing negations.",
         outcomes: [
           "Clean text without destroying meaningful signals",
-          "Handle Unicode, mixed scripts and code-switching",
+          "Handle Unicode: wrong encodings, normalisation and look-alike characters",
           "Match preprocessing to the model you will use",
         ],
+        lessonId: "text-preprocessing",
       },
       {
         slug: "tokenization",
@@ -405,8 +406,9 @@ export const paths: LearningPath[] = [
         outcomes: [
           "Compare word, character and subword tokenization",
           "Explain how byte-pair encoding merges frequent pairs",
-          "Measure how many tokens a language needs for the same sentence",
+          "Measure how many tokens different tokenizers need for the same text",
         ],
+        lessonId: "tokenization",
       },
       {
         slug: "vocabulary-token-ids",
@@ -417,6 +419,7 @@ export const paths: LearningPath[] = [
           "Explain padding, truncation and attention masks",
           "Handle out-of-vocabulary words",
         ],
+        lessonId: "vocabulary-token-ids",
       },
       {
         slug: "word-sentence-representations",
@@ -427,6 +430,7 @@ export const paths: LearningPath[] = [
           "Train a linear text classifier as a baseline",
           "Explain what these representations cannot capture",
         ],
+        lessonId: "word-sentence-representations",
       },
       {
         slug: "embeddings",
@@ -437,6 +441,7 @@ export const paths: LearningPath[] = [
           "Compute cosine similarity between vectors",
           "Recognise biases that embeddings inherit from their training text",
         ],
+        lessonId: "embeddings",
       },
       {
         slug: "sequence-models-attention",
@@ -447,16 +452,18 @@ export const paths: LearningPath[] = [
           "Explain why long sequences were hard for RNNs",
           "Compute a simple attention weighting by hand",
         ],
+        lessonId: "sequence-models-attention",
       },
       {
         slug: "nlp-evaluation-applications",
         title: "NLP evaluation and practical applications",
-        summary: "Metrics for classification and generation, and building NLP systems that work beyond English.",
+        summary: "Metrics for classification and generation, and checking that a model works on the text it will really see.",
         outcomes: [
-          "Choose metrics for classification, tagging and generation tasks",
-          "Evaluate on data that matches real use, including dialects",
-          "Report results per class and per language",
+          "Choose metrics for classification and generation tasks",
+          "Evaluate on data that matches real use, including a new domain",
+          "Report results per class and per slice of the data",
         ],
+        lessonId: "nlp-evaluation-applications",
       },
     ],
     capstone:
